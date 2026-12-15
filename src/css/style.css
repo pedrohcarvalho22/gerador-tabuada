@@ -1,0 +1,13 @@
+body {
+    background-color: #f1f3f5;
+}
+
+.card {
+    max-width: 450px;
+    border-radius: 15px;
+}
+
+h1 {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
