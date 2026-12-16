@@ -46,6 +46,7 @@ gerador-tabuada/
 ## Observação
 
 A tabuada é gerada de 1 a 10 e os resultados são exibidos somente durante a execução da página. Ao atualizar ou fechar o navegador, os resultados são perdidos.
+Link de acesso do site hospedado: https://gerador-tabuada1.netlify.app/
 
 ---
 
