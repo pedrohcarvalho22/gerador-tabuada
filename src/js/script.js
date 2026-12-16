@@ -20,7 +20,7 @@ form.addEventListener('submit', (event) => {
 
     let p = document.createElement('p')
     let list = document.createElement('ul')
-    list.classList.add('list-group')
+    list.classList.add('row', 'row-cols-1', 'row-cols-sm-2', 'g-2', 'list-unstyled')
 
     let text1 = document.createTextNode(`Resultado da tabuada de ${value}: `)
     box.appendChild(text1)
@@ -29,8 +29,13 @@ form.addEventListener('submit', (event) => {
     for (let i = 1; i < 11; i++) {
         let temp = value * i
         let li = document.createElement('li')
-        li.classList.add('list-group-item')
-        li.textContent = (`${value} X ${i} = ${temp}`)
+        li.classList.add('col')
+
+        let item = document.createElement('div')
+        item.classList.add('list-group-item', 'border', 'rounded')
+        item.textContent = `${value} X ${i} = ${temp}`
+
+        li.appendChild(item)
         list.appendChild(li)
     }
 
